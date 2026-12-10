@@ -1,0 +1,36 @@
+name: "Bug report"
+labels: ["bug"]
+description: Create a report to help the Open Build Service website improve
+body:
+  - type: checkboxes
+    attributes:
+      label: Is there an existing issue for this?
+      description: Please search to see if an issue already exists for the bug you encountered.
+      options:
+        - label: I have searched the existing issues
+          required: true
+  - type: textarea
+    attributes:
+      label: Environment
+      description: |
+        examples:
+          - **Page**: https://openbuildservice.org/download/
+          - **Browser**: Firefox 133
+          - **OS**: openSUSE Tumbleweed
+      value: |
+        - Page:
+        - Browser:
+        - OS:
+      render: markdown
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Issue Description
+      description: A concise description of what you're experiencing
+      value: |
+        - Expected behavior:
+        - Current behavior:
+        - Steps to reproduce:
+    validations:
+      required: false
