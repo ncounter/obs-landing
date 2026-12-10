@@ -1,0 +1,26 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "customManagers:githubActionsVersions",
+    "helpers:pinGitHubActionDigests"
+  ],
+  "semanticCommits": "enabled",
+  "minimumReleaseAge": "7 days",
+  "minimumReleaseAgeBehaviour": "timestamp-optional",
+  "osvVulnerabilityAlerts": true,
+  "packageRules": [
+    {
+      "description": "Group Jekyll-related gems",
+      "matchPackageNames": [
+        "jekyll",
+        "jekyll-archives",
+        "jekyll-paginate",
+        "jekyll-sass-converter",
+        "jekyll-watch",
+        "jemoji"
+      ],
+      "groupName": "jekyll"
+    }
+  ]
+}
