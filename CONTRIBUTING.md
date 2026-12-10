@@ -14,7 +14,8 @@ Read this guide on how to do that.
 
 ## How to contribute code
 
-1. Fork the repository and make a pull-request with your changes
+1. Fork the repository and make a pull-request with your changes, filling in the pull request template
+1. Netlify builds a deploy preview for every pull-request. The build must pass, and you should check your change in the preview
 1. One of the maintainers will review your pull-request
     1. If you are already a contributor and you get a positive review, you can merge your pull-request yourself
     1. If you are not already a contributor, one of the existing contributors will merge your pull-request
@@ -71,13 +72,38 @@ this change, if you are aware of any.
 
 To isolate your host system from development we have prepared a container
 based development environment, based on [docker-compose](https://docs.docker.com/compose/).
-Just run 
+Just run
 
 ```bash
-docker-compose up
+docker compose up
 ```
 
-and access the page at http://localhost:4000
+and access the page at http://localhost:4000. Stop it with `Ctrl+C`, or with
+`docker compose down`.
+
+Without Docker, install the Ruby version from `.ruby-version` and run:
+
+```bash
+bundle install
+bundle exec jekyll serve --future
+```
+
+### Check Your Changes
+
+There is no automated test suite. Before opening a pull-request, make sure the
+site builds with the same command Netlify runs for deploy previews:
+
+```bash
+bundle exec jekyll build --future
+```
+
+### Manuals
+
+The manuals in `help/manuals/obs-*-guide/` and `files/manuals/` are generated, so don't edit
+them here. Change their sources in
+[open-build-service-documentation](https://github.com/openSUSE/open-build-service-documentation)
+instead: every push to its `master` branch rebuilds the manuals and commits them to
+this repository ("Update books to current state").
 
 ## How To
 
