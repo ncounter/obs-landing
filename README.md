@@ -1,5 +1,7 @@
 # The Open Build Service Landing page
 
+This is the source of [openbuildservice.org](https://openbuildservice.org), the website of the [Open Build Service](https://github.com/openSUSE/open-build-service) (OBS). It holds the landing, download and help pages, the user and admin manuals, and the team blog with sprint reports, release announcements and post-mortems. It's for OBS users looking for information, and for the OBS team publishing it.
+
 This page is designed with [Semantic UI](https://semantic-ui.com/) and [The Noun Project](https://thenounproject.com) icons.
 Build with [Jekyll](https://github.com/mojombo/jekyll) and served via [Netlify](https://www.netlify.com/) to
 [openbuildservice.org](http://www.openbuildservice.org)
@@ -7,6 +9,8 @@ Build with [Jekyll](https://github.com/mojombo/jekyll) and served via [Netlify](
 ## Contribute
 
 Check out our [contribution guide](CONTRIBUTING.md).
+
+To run the site locally, see [Development Environment](CONTRIBUTING.md#development-environment).
 
 ## Deployments
 
